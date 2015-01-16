@@ -1,4 +1,4 @@
-General Principle of our UI
+General Principle of User Interface Design
 * Fulfill requirement
 * Clean
 * Minimal step
